@@ -135,5 +135,7 @@ streamlit>=1.30.0
 
 **Author**
 M.Z.M. Rizmy (258736A)
+
 Master of Data Science & Artificial Intelligence
+
 Department of Computer Science & Engineering, University of Moratuwa
