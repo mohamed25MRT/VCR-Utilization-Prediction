@@ -73,7 +73,7 @@ Instant loading via pre-computed forecast CSVs, featuring KPI scorecards, High/L
 
 **Project Structure**
 
-vcr-utilization-prediction/
+*vcr-utilization-prediction/*
 ├── data/
 │   └── anonymized_rdd/               # Anonymized weekly CSV exports (no PII)
 ├── outputs/
