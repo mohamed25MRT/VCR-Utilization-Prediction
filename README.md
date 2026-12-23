@@ -74,8 +74,10 @@ Instant loading via pre-computed forecast CSVs, featuring KPI scorecards, High/L
 **Project Structure**
 
 **vcr-utilization-prediction/**
+
 **├── data/**
 │   └── anonymized_rdd/               # Anonymized weekly CSV exports (no PII)
+
 
 **├── outputs/**
 │   ├── Final_VCR_Forecast_Report.csv # Full XGBoost 4-week forecast & tiers
@@ -84,6 +86,7 @@ Instant loading via pre-computed forecast CSVs, featuring KPI scorecards, High/L
 │   ├── Low_Demand_Watchlist.csv      # Flagged under-utilized devices (<5 hrs/wk)
 │   ├── XGBoost_Feature_Importance.csv# Feature importance scores for explainability
 │   └── RNN_Cold_Start_Devices.csv    # Devices with <8 weeks history
+
 **├── src/**
 │   ├── Data_Processor.py
 │   ├── Data_Processor_RNN.py
