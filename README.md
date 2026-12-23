@@ -81,34 +81,56 @@ Instant loading via pre-computed forecast CSVs, featuring KPI scorecards, High/L
 
 **├── outputs/**
 │   ├── Final_VCR_Forecast_Report.csv # Full XGBoost 4-week forecast & tiers
+
 │   ├── rnn_fleet_forecast.csv        # Full RNN Seq2Seq 4-week forecast & tiers
+
 │   ├── High_Demand_Watchlist.csv     # Flagged high-utilization devices (>=35 hrs/wk)
+
 │   ├── Low_Demand_Watchlist.csv      # Flagged under-utilized devices (<5 hrs/wk)
+
 │   ├── XGBoost_Feature_Importance.csv# Feature importance scores for explainability
+
 │   └── RNN_Cold_Start_Devices.csv    # Devices with <8 weeks history
 
 **├── src/**
 │   ├── Data_Processor.py
+
 │   ├── Data_Processor_RNN.py
+
 │   ├── Model_Train.py
+
 │   ├── Forecasts_Prediction.py
+
 │   ├── Seq2Seq_Pred.py
+
 │   ├── main.py                       # Entry point for XGBoost pipeline
+
 │   └── mainRNN.py                    # Entry point for RNN Seq2Seq pipeline
+
 ├── app.py                            # Streamlit interactive dashboard
+
 ├── PII_Anonymization.py                 # PII scrubbing script
+
 ├── requirements.txt                  # Python dependencies
+
 ├── .gitignore
+
 └── README.md
 
 ***Python Dependencies***
 
 pandas>=2.0.0
+
 numpy>=1.24.0
+
 scikit-learn>=1.3.0
+
 xgboost>=2.0.0
+
 tensorflow>=2.15.0
+
 matplotlib>=3.7.0
+
 streamlit>=1.30.0
 
 **Author**
