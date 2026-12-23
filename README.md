@@ -97,6 +97,16 @@ Instant loading via pre-computed forecast CSVs, featuring KPI scorecards, High/L
 ├── .gitignore
 └── README.md
 
+***Python Dependencies***
+
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+tensorflow>=2.15.0
+matplotlib>=3.7.0
+streamlit>=1.30.0
+
 **Author**
 M.Z.M. Rizmy (258736A)
 Master of Data Science & Artificial Intelligence
