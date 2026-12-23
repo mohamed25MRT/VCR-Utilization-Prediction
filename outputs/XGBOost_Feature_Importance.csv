@@ -1,0 +1,18 @@
+Feature,Importance
+Rolling_AVG_4WK,0.22526316
+Total Hours Used,0.14648889
+Total Hours Used_lag1,0.109039254
+Digital Signage_lag1,0.06786736
+WeekNumber,0.06310769
+Digital Signage,0.061966937
+Local Display Wired,0.057351664
+Calls,0.049644433
+Calls_lag1,0.045014586
+Local Display Wired_lag1,0.042329617
+Local Display Wireless_lag1,0.033276312
+USB Passthrough_lag1,0.02608892
+USB Passthrough,0.020449053
+Local Display Wireless,0.019693837
+Whiteboarding_lag1,0.019395128
+Whiteboarding,0.013023116
+Is_Holiday,0.0
